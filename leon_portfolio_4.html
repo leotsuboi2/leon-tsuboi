@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leon Tsuboi</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0D0D0D;
+    color: #F0EBE3;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+  }
+  header {
+    padding: 5rem 4rem 4rem;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 7vw, 6rem);
+    font-weight: 400;
+    line-height: 1.05;
+    color: #F0EBE3;
+  }
+  h1 em { font-style: italic; color: #C8C4BB; }
+  .tagline {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #B5451A;
+  }
+  main { padding: 4rem; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+    gap: 2rem;
+  }
+  .item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    text-decoration: none;
+  }
+  .thumb-wrap {
+    position: relative;
+    padding-bottom: 56.25%;
+    background: #161616;
+    overflow: hidden;
+  }
+  .thumb-wrap img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.2s;
+  }
+  .item:hover .thumb-wrap img { opacity: 0.75; }
+  .play {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+  }
+  .play-btn {
+    width: 56px;
+    height: 56px;
+    background: rgba(0,0,0,0.6);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+  }
+  .item:hover .play-btn { background: #B5451A; }
+  .play-triangle {
+    width: 0; height: 0;
+    border-style: solid;
+    border-width: 10px 0 10px 18px;
+    border-color: transparent transparent transparent #F0EBE3;
+    margin-left: 4px;
+  }
+  .item-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: #888880;
+  }
+  footer {
+    padding: 2rem 4rem;
+    border-top: 1px solid rgba(255,255,255,0.07);
+    font-size: 0.8rem;
+  }
+  footer a { color: #888880; text-decoration: none; }
+  footer a:hover { color: #F0EBE3; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Leon <em>Tsuboi</em></h1>
+  <p class="tagline">Filmmaker · Content Creator · Photographer · Duncan, BC</p>
+</header>
+
+<main>
+  <div class="grid">
+
+    <a class="item" href="https://www.youtube.com/watch?v=ngQSsMRTq1E" target="_blank">
+      <div class="thumb-wrap">
+        <img src="https://img.youtube.com/vi/ngQSsMRTq1E/maxresdefault.jpg" alt="Video">
+        <div class="play"><div class="play-btn"><div class="play-triangle"></div></div></div>
+      </div>
+      <span class="item-label">Music Video</span>
+    </a>
+
+    <a class="item" href="https://www.youtube.com/watch?v=2GP0JHxcua8" target="_blank">
+      <div class="thumb-wrap">
+        <img src="https://img.youtube.com/vi/2GP0JHxcua8/maxresdefault.jpg" alt="Video">
+        <div class="play"><div class="play-btn"><div class="play-triangle"></div></div></div>
+      </div>
+      <span class="item-label">Video Production</span>
+    </a>
+
+    <a class="item" href="https://www.youtube.com/watch?v=yVTYIHN37u4" target="_blank">
+      <div class="thumb-wrap">
+        <img src="https://img.youtube.com/vi/yVTYIHN37u4/maxresdefault.jpg" alt="Video">
+        <div class="play"><div class="play-btn"><div class="play-triangle"></div></div></div>
+      </div>
+      <span class="item-label">Video Production</span>
+    </a>
+
+    <a class="item" href="https://www.youtube.com/watch?v=nErUlD2DbtQ" target="_blank">
+      <div class="thumb-wrap">
+        <img src="https://img.youtube.com/vi/nErUlD2DbtQ/maxresdefault.jpg" alt="Video">
+        <div class="play"><div class="play-btn"><div class="play-triangle"></div></div></div>
+      </div>
+      <span class="item-label">Video Production</span>
+    </a>
+
+    <a class="item" href="https://www.youtube.com/watch?v=QnIe0LDjiGA" target="_blank">
+      <div class="thumb-wrap">
+        <img src="https://img.youtube.com/vi/QnIe0LDjiGA/maxresdefault.jpg" alt="Video">
+        <div class="play"><div class="play-btn"><div class="play-triangle"></div></div></div>
+      </div>
+      <span class="item-label">Video Production</span>
+    </a>
+
+    <a class="item" href="https://www.youtube.com/watch?v=pb6zOPgJAF0" target="_blank">
+      <div class="thumb-wrap">
+        <img src="https://img.youtube.com/vi/pb6zOPgJAF0/maxresdefault.jpg" alt="Video">
+        <div class="play"><div class="play-btn"><div class="play-triangle"></div></div></div>
+      </div>
+      <span class="item-label">Video Production</span>
+    </a>
+
+    <a class="item" href="https://www.youtube.com/watch?v=XBWHux4XPnA" target="_blank">
+      <div class="thumb-wrap">
+        <img src="https://img.youtube.com/vi/XBWHux4XPnA/maxresdefault.jpg" alt="Video">
+        <div class="play"><div class="play-btn"><div class="play-triangle"></div></div></div>
+      </div>
+      <span class="item-label">Video Production</span>
+    </a>
+
+  </div>
+</main>
+
+<footer>
+  <a href="mailto:leotsuboi2@gmail.com">leotsuboi2@gmail.com</a>
+</footer>
+
+</body>
+</html>
